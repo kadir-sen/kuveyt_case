@@ -1,0 +1,49 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+coverage/
+
+# Environment — never commit real secrets
+.env
+.env.*
+!.env.example
+
+# Databases and SQLite WAL files
+*.db
+*.sqlite
+*.sqlite3
+*.db-shm
+*.db-wal
+
+# Node / Frontend build artifacts
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+vite.config.js
+vite.config.d.ts
+
+# Local tooling
+.tools/
+
+# Logs and temp files
+logs/
+tmp/
+*.log
+
+# Editor config
+.idea/
+.vscode/
+
+# Qdrant runtime data (Docker volumes handle persistence)
+qdrant_storage/
